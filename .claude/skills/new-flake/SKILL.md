@@ -1,6 +1,6 @@
 ---
 name: new-flake
-description: Add a new flake template to this repo. Scaffolds templates/<name>/, registers it in nix/templates.nix, documents it in README.md, wires up .github/dependabot.yml, and copies the standard CODEOWNERS + auto-assign workflow. Use when adding or scaffolding a new flake template.
+description: Add a new flake template to this repo. Scaffolds templates/<name>/, registers it in nix/templates.nix, documents it in README.md, and copies the standard CODEOWNERS + auto-assign workflow. Use when adding or scaffolding a new flake template.
 user-invocable: true
 ---
 
@@ -14,8 +14,7 @@ Copy this checklist and check off each step as you go:
 - [ ] 3. Copy standard GitHub files
 - [ ] 4. Register in nix/templates.nix
 - [ ] 5. Document in root README.md
-- [ ] 6. Add dependabot entries
-- [ ] 7. Verify
+- [ ] 6. Verify
 ```
 
 ## 1. Create `templates/<name>/`
@@ -70,11 +69,7 @@ Add the entry in alphabetical order. See [references/registry-and-readme.md](ref
 
 Add a `### <name>` entry inside the existing `<details>` block, in alphabetical order. See [references/registry-and-readme.md](references/registry-and-readme.md) for the format and real examples.
 
-## 6. Add dependabot entries
-
-Add to `.github/dependabot.yml`. The github-actions entry is always required (every template ships auto-assign.yml). Add language entries for Rust/Node.js/Python if applicable. See [references/dependabot.md](references/dependabot.md) for formats and real examples.
-
-## 7. Verify
+## 6. Verify
 
 ```bash
 # New files are invisible to flake eval until staged
