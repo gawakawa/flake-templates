@@ -6,14 +6,11 @@
   "minimumReleaseAge": "7 days",
   "prConcurrentLimit": 10,
   "commitMessagePrefix": ":arrow_up:",
-  "gitIgnoredAuthors": ["279418563+gawakawa-bot[bot]@users.noreply.github.com"],
+  "gitIgnoredAuthors": [
+    "279418563+gawakawa-bot[bot]@users.noreply.github.com",
+    "github-actions[bot]@users.noreply.github.com"
+  ],
   "packageRules": [
-    {
-      "description": "pnpm template stays on Dependabot (update-pnpm-hash.yml depends on its PRs)",
-      "matchManagers": ["npm"],
-      "matchFileNames": ["templates/pnpm/**"],
-      "enabled": false
-    },
     {
       "matchManagers": ["cargo", "npm", "pep621", "deno"],
       "matchUpdateTypes": ["major"],
