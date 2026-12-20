@@ -11,7 +11,7 @@ _: {
         version = "1.0.0";
         inherit src pnpm;
         fetcherVersion = 3;
-        hash = "sha256-oiE47iA61njDW6jHGQKY5qeDgqaRj0Fz0oHYsIcnJcc=";
+        hash = "sha256-aCeFNtvyDMKU04wJqO+LhDBI77LS+5uhvfox1Nk3MjA=";
       };
 
       nodeModules = pkgs.stdenvNoCC.mkDerivation {
